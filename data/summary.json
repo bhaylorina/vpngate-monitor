@@ -1,15 +1,15 @@
 {
  "meta": {
-  "fetched_at": "2026-12-05T00:32:21Z",
+  "fetched_at": "2026-12-05T15:05:55Z",
   "source": "https://www.vpngate.net/api/iphone/",
   "http_status": 200,
-  "raw_bytes": 1307139,
-  "sha256": "246db2632fca4ced1ea3624ee901ab58704d53dfa94ccd20fbb0b1d24bdd8501",
-  "duration_s": 3.67,
-  "rows_parsed": 97,
+  "raw_bytes": 1280116,
+  "sha256": "f25e54e1d2308a908d55bfe30556b3c973c26ec6abac33f44f19e0800fa31bf2",
+  "duration_s": 2.8,
+  "rows_parsed": 95,
   "rows_malformed": 0,
   "rows_cleaned": 93,
-  "rows_dropped_invalid": 4,
+  "rows_dropped_invalid": 2,
   "removed_exact_duplicates": 0,
   "removed_same_ip_duplicates": 0,
   "unique_servers": 93,
@@ -20,30 +20,44 @@
   "recall_days": 30
  },
  "fetched": 93,
- "tested": 13,
- "alive": 0,
- "dead": 13,
- "untested": 2987,
- "alive_pct": 0.0,
+ "tested": 14,
+ "alive": 2,
+ "dead": 12,
+ "untested": 2986,
+ "alive_pct": 14.285714285714286,
  "usability": 0.0,
- "avg_mbps": null,
- "median_mbps": null,
- "max_mbps": null,
+ "avg_mbps": 0.67,
+ "median_mbps": 1.02,
+ "max_mbps": 1.02,
  "mismatches": 0,
  "historical_known": 2907,
- "revived": 0,
- "avg_connect_ms": null,
- "fastest": [],
+ "revived": 2,
+ "avg_connect_ms": 3129.0,
+ "fastest": [
+  {
+   "HostName": "vpn359610091-udp",
+   "IP": "103.172.220.133",
+   "CountryShort": "IN",
+   "in_current_list": false,
+   "download_mbps": 1.02
+  },
+  {
+   "HostName": "vpn359610091",
+   "IP": "103.172.220.133",
+   "CountryShort": "IN",
+   "in_current_list": false,
+   "download_mbps": 0.32
+  }
+ ],
  "failure_breakdown": {
-  "tls_handshake_failed": 10,
-  "auth_failed": 2,
-  "connect_timeout": 1
+  "tls_handshake_failed": 11,
+  "cipher_error": 1
  },
- "runner_ip": "40.77.124.147",
+ "runner_ip": "3.41.210.70",
  "run": {
-  "number": "47",
-  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/47455045029",
+  "number": "48",
+  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/47534147838",
   "event": "schedule",
-  "generated_at": "2026-12-05T00:33:38Z"
+  "generated_at": "2026-12-05T15:07:04Z"
  }
 }
