@@ -1,63 +1,63 @@
 {
  "meta": {
-  "fetched_at": "2026-12-05T15:05:55Z",
+  "fetched_at": "2026-12-05T23:45:37Z",
   "source": "https://www.vpngate.net/api/iphone/",
   "http_status": 200,
-  "raw_bytes": 1280116,
-  "sha256": "f25e54e1d2308a908d55bfe30556b3c973c26ec6abac33f44f19e0800fa31bf2",
-  "duration_s": 2.8,
-  "rows_parsed": 95,
+  "raw_bytes": 1253119,
+  "sha256": "a8021139a76b15b67aff274046240f723915afecad169eade9a0cd9803010ef5",
+  "duration_s": 6.85,
+  "rows_parsed": 93,
   "rows_malformed": 0,
-  "rows_cleaned": 93,
-  "rows_dropped_invalid": 2,
+  "rows_cleaned": 89,
+  "rows_dropped_invalid": 4,
   "removed_exact_duplicates": 0,
   "removed_same_ip_duplicates": 0,
-  "unique_servers": 93,
-  "with_endpoint": 93,
+  "unique_servers": 89,
+  "with_endpoint": 89,
   "registry_size": 3000,
   "test_plan_size": 3000,
-  "test_plan_current": 93,
+  "test_plan_current": 89,
   "recall_days": 30
  },
- "fetched": 93,
+ "fetched": 89,
  "tested": 14,
  "alive": 2,
  "dead": 12,
  "untested": 2986,
  "alive_pct": 14.285714285714286,
  "usability": 0.0,
- "avg_mbps": 0.67,
- "median_mbps": 1.02,
- "max_mbps": 1.02,
+ "avg_mbps": 1.005,
+ "median_mbps": 1.49,
+ "max_mbps": 1.49,
  "mismatches": 0,
- "historical_known": 2907,
+ "historical_known": 2911,
  "revived": 2,
- "avg_connect_ms": 3129.0,
+ "avg_connect_ms": 3129.5,
  "fastest": [
   {
    "HostName": "vpn359610091-udp",
    "IP": "103.172.220.133",
    "CountryShort": "IN",
    "in_current_list": false,
-   "download_mbps": 1.02
+   "download_mbps": 1.49
   },
   {
    "HostName": "vpn359610091",
    "IP": "103.172.220.133",
    "CountryShort": "IN",
    "in_current_list": false,
-   "download_mbps": 0.32
+   "download_mbps": 0.52
   }
  ],
  "failure_breakdown": {
   "tls_handshake_failed": 11,
-  "cipher_error": 1
+  "connect_timeout": 1
  },
- "runner_ip": "3.41.210.70",
+ "runner_ip": "74.249.39.149",
  "run": {
-  "number": "48",
-  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/47534147838",
+  "number": "49",
+  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/47584075999",
   "event": "schedule",
-  "generated_at": "2026-12-05T15:07:04Z"
+  "generated_at": "2026-12-05T23:46:55Z"
  }
 }
