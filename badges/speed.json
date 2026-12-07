@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
  "label": "avg measured speed",
- "message": "pending",
- "color": "lightgrey"
+ "message": "6.9 Mbps",
+ "color": "orange"
 }
