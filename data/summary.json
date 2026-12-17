@@ -1,84 +1,85 @@
 {
  "meta": {
-  "fetched_at": "2026-12-16T20:42:28Z",
+  "fetched_at": "2026-12-17T04:23:46Z",
   "source": "https://www.vpngate.net/api/iphone/",
   "http_status": 200,
-  "raw_bytes": 1279943,
-  "sha256": "c7ad5411a44f19ccf6ed5271b9d9a694635907dd2a5242cf98e2a6c41308aeeb",
-  "duration_s": 2.33,
-  "rows_parsed": 95,
+  "raw_bytes": 1334078,
+  "sha256": "7d6b6b72138c79d45ed2d85183080fe6f3e9b6aedb79529551e3ea2fd3fadfeb",
+  "duration_s": 1.99,
+  "rows_parsed": 99,
   "rows_malformed": 0,
-  "rows_cleaned": 91,
-  "rows_dropped_invalid": 4,
+  "rows_cleaned": 97,
+  "rows_dropped_invalid": 2,
   "removed_exact_duplicates": 0,
   "removed_same_ip_duplicates": 0,
-  "unique_servers": 91,
-  "with_endpoint": 91,
+  "unique_servers": 97,
+  "with_endpoint": 97,
   "registry_size": 3000,
   "test_plan_size": 3000,
-  "test_plan_current": 91,
+  "test_plan_current": 97,
   "recall_days": 30
  },
- "fetched": 91,
- "tested": 13,
+ "fetched": 97,
+ "tested": 15,
  "alive": 5,
- "dead": 8,
- "untested": 2987,
- "alive_pct": 38.46153846153846,
+ "dead": 10,
+ "untested": 2985,
+ "alive_pct": 33.333333333333336,
  "usability": 0.0,
- "avg_mbps": 10.274,
- "median_mbps": 14.06,
- "max_mbps": 18.13,
+ "avg_mbps": 8.818000000000001,
+ "median_mbps": 7.44,
+ "max_mbps": 17.94,
  "mismatches": 0,
- "historical_known": 2909,
+ "historical_known": 2903,
  "revived": 5,
- "avg_connect_ms": 3052.4,
+ "avg_connect_ms": 3056.2,
  "fastest": [
   {
    "HostName": "vpn769846531-udp",
    "IP": "183.83.161.219",
    "CountryShort": "IN",
    "in_current_list": false,
-   "download_mbps": 18.13
+   "download_mbps": 17.94
   },
   {
    "HostName": "vpn769846531-udp",
    "IP": "183.83.161.219",
    "CountryShort": "IN",
    "in_current_list": false,
-   "download_mbps": 18.13
+   "download_mbps": 17.94
   },
   {
    "HostName": "vpn431360022-udp",
    "IP": "183.87.161.202",
    "CountryShort": "IN",
    "in_current_list": false,
-   "download_mbps": 14.06
+   "download_mbps": 7.44
   },
   {
    "HostName": "vpn431360022",
    "IP": "183.87.161.202",
    "CountryShort": "IN",
    "in_current_list": false,
-   "download_mbps": 0.57
+   "download_mbps": 0.43
   },
   {
    "HostName": "vpn359610091",
    "IP": "103.172.220.133",
    "CountryShort": "IN",
    "in_current_list": false,
-   "download_mbps": 0.48
+   "download_mbps": 0.34
   }
  ],
  "failure_breakdown": {
-  "tls_handshake_failed": 5,
-  "connect_timeout": 3
+  "tls_handshake_failed": 7,
+  "connect_timeout": 2,
+  "connection_refused": 1
  },
- "runner_ip": "4.154.246.50",
+ "runner_ip": "48.217.26.129",
  "run": {
-  "number": "67",
-  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/49900016317",
+  "number": "68",
+  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/49975251678",
   "event": "schedule",
-  "generated_at": "2026-12-16T20:44:04Z"
+  "generated_at": "2026-12-17T04:25:24Z"
  }
 }
