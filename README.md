@@ -14,54 +14,39 @@
 
 | | |
 |---|---|
-| **Run** | [#72 · view run](https://github.com/bhaylorina/vpngate-monitor/actions/runs/50289805542) · 2026-12-18 11:54:15 UTC · trigger: `schedule` |
+| **Run** | [#73 · view run](https://github.com/bhaylorina/vpngate-monitor/actions/runs/50347477175) · 2026-12-18 17:17:13 UTC · trigger: `schedule` |
 | **Servers fetched (unique)** | **96** |
 | **Duplicates removed** | 0 exact + 0 same-IP |
-| **Servers tested** | **13 of 3,000** — all 96 current + 2,904 historical (every server seen in the API within 30 days) |
-| **✅ Verified alive** (tunnel up + egress proven) | **4** — 0 from the current list + 4 historical ♻️ |
-| **❌ Dead / unusable** | 9 |
+| **Servers tested** | **12 of 3,000** — all 96 current + 2,904 historical (every server seen in the API within 30 days) |
+| **✅ Verified alive** (tunnel up + egress proven) | **0** — 0 from the current list + 0 historical ♻️ |
+| **❌ Dead / unusable** | 12 |
 | **Usability** | **0.0%** of everything VPN Gate lists right now actually works |
-| **⚡ Measured speed (avg / median / max)** | **8.8 / 10.5 / 14.7 Mbps** |
-| **🚀 Fastest verified** | **vpn368881682-udp** · 🇮🇳 India · **14.7 Mbps** |
 | **🧭 Exit-country mismatches** | 0 (server exits somewhere else than it claims) |
-| **🤝 Handshake time (alive, avg)** | 3.8 s |
-| **Untested** | 2,987 |
+| **Untested** | 2,988 |
 
 ## 🚀 Fastest verified servers
 
-| # | Server | Country | List | Endpoint | Handshake | Measured ↓ | Claimed ↓ | Score |
-|---:|---|---|---|---|---:|---:|---:|---:|
-| 1 | `vpn368881682-udp` | 🇮🇳 India | ♻️ historical | `106.51.189.183:1407`/udp | 2.3s | **14.7 Mbps** | 10.0 Mbps | 150,000 |
-| 2 | `vpn368881682` | 🇮🇳 India | ♻️ historical | `106.51.189.183:1531`/tcp | 4.0s | **10.5 Mbps** | 56.9 Mbps | 611,038 |
-| 3 | `vpn605649431` | 🇮🇳 India | ♻️ historical | `103.249.78.38:1472`/tcp | 4.8s | **9.6 Mbps** | 61.3 Mbps | 616,837 |
-| 4 | `vpn359610091` | 🇮🇳 India | ♻️ historical | `103.172.220.133:995`/tcp | 4.3s | **0.4 Mbps** | 308.2 Mbps | 1,465,140 |
-
-*Measured = 5 MB download through the live tunnel to speed.cloudflare.com. Claimed = the server's self-reported line speed in the VPN Gate API. 'Historical' servers are no longer in the API's current top list but still answered our tunnel — we keep re-testing everything we have ever seen.*
+⏳ No verified-alive servers yet — waiting for the first completed test run.
 
 ## ⭐ Top-scored & verified alive
 
-| # | Server | Country | Score | Claimed ↓ | Measured ↓ | Sessions | Uptime | Log policy |
-|---:|---|---|---:|---:|---:|---:|---:|---|
-| 1 | `vpn359610091` | 🇮🇳 IN | 1,465,140 | 308.2 Mbps | 0.4 Mbps | 24 | 33.4 d | 2weeks |
-| 2 | `vpn605649431` | 🇮🇳 IN | 616,837 | 61.3 Mbps | 9.6 Mbps | 1 | 0.0 h | 2weeks |
-| 3 | `vpn368881682` | 🇮🇳 IN | 611,038 | 56.9 Mbps | 10.5 Mbps | 30 | 0.0 h | 2weeks |
-| 4 | `vpn368881682-udp` | 🇮🇳 IN | 150,000 | 10.0 Mbps | 14.7 Mbps | 1 | 1.0 h | 2weeks |
+⏳ Pending first completed test run.
 
 ## 🌍 Countries
 
 | Country | Servers | Verified alive | Best measured ↓ | Fastest server |
 |---|---:|---:|---:|---|
-| 🇯🇵 Japan (JP) | 1,181 | 0 | 0.0 Mbps | `` |
-| 🇰🇷 Korea Republic of (KR) | 1,034 | 0 | 0.0 Mbps | `` |
+| 🇯🇵 Japan (JP) | 1,178 | 0 | 0.0 Mbps | `` |
+| 🇰🇷 Korea Republic of (KR) | 1,041 | 0 | 0.0 Mbps | `` |
 | 🇷🇺 Russian Federation (RU) | 289 | 0 | 0.0 Mbps | `` |
-| 🇹🇭 Thailand (TH) | 188 | 0 | 0.0 Mbps | `` |
-| 🇺🇸 United States (US) | 80 | 0 | 0.0 Mbps | `` |
-| 🇻🇳 Viet Nam (VN) | 65 | 0 | 0.0 Mbps | `` |
-| 🇮🇳 India (IN) | 30 | 4 | 14.7 Mbps | `vpn368881682-udp` |
+| 🇹🇭 Thailand (TH) | 186 | 0 | 0.0 Mbps | `` |
+| 🇺🇸 United States (US) | 77 | 0 | 0.0 Mbps | `` |
+| 🇻🇳 Viet Nam (VN) | 64 | 0 | 0.0 Mbps | `` |
+| 🇮🇳 India (IN) | 29 | 0 | 0.0 Mbps | `` |
 | 🇭🇷 Croatia (LOCAL Name: Hrvatska) (HR) | 13 | 0 | 0.0 Mbps | `` |
-| 🇨🇦 Canada (CA) | 10 | 0 | 0.0 Mbps | `` |
+| 🇨🇦 Canada (CA) | 11 | 0 | 0.0 Mbps | `` |
 | 🇬🇧 United Kingdom (GB) | 10 | 0 | 0.0 Mbps | `` |
-| 🇮🇩 Indonesia (ID) | 9 | 0 | 0.0 Mbps | `` |
+| 🇮🇩 Indonesia (ID) | 10 | 0 | 0.0 Mbps | `` |
 | 🇲🇽 Mexico (MX) | 8 | 0 | 0.0 Mbps | `` |
 | 🇦🇺 Australia (AU) | 6 | 0 | 0.0 Mbps | `` |
 | 🇫🇷 France (FR) | 6 | 0 | 0.0 Mbps | `` |
@@ -70,13 +55,13 @@
 | 🇺🇦 Ukraine (UA) | 4 | 0 | 0.0 Mbps | `` |
 | 🇻🇪 Venezuela (VE) | 4 | 0 | 0.0 Mbps | `` |
 | 🇦🇷 Argentina (AR) | 3 | 0 | 0.0 Mbps | `` |
+| 🇧🇾 Belarus (BY) | 3 | 0 | 0.0 Mbps | `` |
 | 🇭🇺 Hungary (HU) | 3 | 0 | 0.0 Mbps | `` |
 | 🇯🇴 Jordan (JO) | 3 | 0 | 0.0 Mbps | `` |
 | 🇵🇪 Peru (PE) | 3 | 0 | 0.0 Mbps | `` |
 | 🇵🇭 Philippines (PH) | 3 | 0 | 0.0 Mbps | `` |
 | 🇸🇦 Saudi Arabia (SA) | 3 | 0 | 0.0 Mbps | `` |
 | 🇦🇪 United Arab Emirates (AE) | 2 | 0 | 0.0 Mbps | `` |
-| 🇧🇾 Belarus (BY) | 2 | 0 | 0.0 Mbps | `` |
 | 🇩🇪 Germany (DE) | 2 | 0 | 0.0 Mbps | `` |
 | 🇫🇮 Finland (FI) | 2 | 0 | 0.0 Mbps | `` |
 | 🇱🇻 Latvia (LV) | 2 | 0 | 0.0 Mbps | `` |
@@ -95,16 +80,7 @@
 
 ## 🕵️ Claim vs. reality
 
-The VPN Gate `Speed` field is whatever the server *claims*. Here is the truth, measured through a live tunnel — the hall of shame (claimed ≫ delivered):
-
-| Server | Country | Claims | Delivers | Reality ratio |
-|---|---|---:|---:|---:|
-| `vpn359610091` | 🇮🇳 IN | 308 Mbps | 0.4 Mbps | 0% |
-| `vpn605649431` | 🇮🇳 IN | 61 Mbps | 9.6 Mbps | 16% |
-| `vpn368881682` | 🇮🇳 IN | 57 Mbps | 10.5 Mbps | 18% |
-| `vpn368881682-udp` | 🇮🇳 IN | 10 Mbps | 14.7 Mbps | 147% |
-
-Most honest of this round: `vpn368881682-udp` (15 Mbps), `vpn368881682` (11 Mbps), `vpn605649431` (10 Mbps), `vpn359610091` (0 Mbps).
+⏳ Pending first completed test run.
 
 ## 🧭 Exit-country mismatches
 
@@ -112,12 +88,13 @@ Most honest of this round: `vpn368881682-udp` (15 Mbps), `vpn368881682` (11 Mbps
 
 ## 📈 History
 
-Alive % trend (last 95 runs): `██▇▆▆▃▅▆▅▅▅█▅▅▅▅▅▅▅▅▅▅▅▄▅▄▃▃██▆█████▅▅█▄▄▁▄▂▅▅▆▅▄▄▄▃▃▃▁▃▁▃▁▂▂▂▂▂▃▁▃▃▁▄▁▂▂▂▂▁▄▂▄▁▄▃▁▄▄▂▂▄▃▁▄▄▅▃▄`
+Alive % trend (last 96 runs): `██▇▆▆▃▅▆▅▅▅█▅▅▅▅▅▅▅▅▅▅▅▄▅▄▃▃██▆█████▅▅█▄▄▁▄▂▅▅▆▅▄▄▄▃▃▃▁▃▁▃▁▂▂▂▂▂▃▁▃▃▁▄▁▂▂▂▂▁▄▂▄▁▄▃▁▄▄▂▂▄▃▁▄▄▅▃▄▄`
 
-Avg measured speed (Mbps): `▆▆▅▆▅▇▇▆▅▆▅▆▆▆▆▇▆██▆▇▇▆▇▆▅▅█▇▆▇▇▅▄▆▇▆█▇▆▆▇█▅▅▇█▇▂█▁▆▆▅▇▅▆▇▇▇▇▆▄▆█▃▁▁▁▁▄▁▆▁▄▅▁▅▅▁▅▅▃▁▅▅▆▅▆`
+Avg measured speed (Mbps): `▆▆▅▆▅▇▇▆▅▆▅▆▆▆▆▇▆██▆▇▇▆▇▆▅▅█▇▆▇▇▅▄▆▇▆█▇▆▆▇█▅▅▇█▇▂█▁▆▆▅▇▅▆▇▇▇▇▆▄▆█▃▁▁▁▁▄▁▆▁▄▅▁▅▅▁▅▅▃▁▅▅▆▅▆▅`
 
 | Run at | Fetched | Alive | Alive % | Avg ↓ | Max ↓ | Mismatches |
 |---|---:|---:|---:|---:|---:|---:|
+| 2026-12-18 11:54:15 UTC | 96 | 4 | 31% | 8.8 | 14.7 | 0 |
 | 2026-12-18 03:42:02 UTC | 95 | 5 | 36% | 11.8 | 16.4 | 0 |
 | 2026-12-17 21:44:41 UTC | 95 | 4 | 29% | 9.9 | 18.5 | 0 |
 | 2026-12-17 12:15:40 UTC | 98 | 6 | 46% | 11.2 | 16.1 | 0 |
@@ -132,7 +109,6 @@ Avg measured speed (Mbps): `▆▆▅▆▅▇▇▆▅▆▅▆▆▆▆▇▆�
 | 2026-12-11 13:20:25 UTC | 95 | 3 | 30% | 9.2 | 15.7 | 0 |
 | 2026-12-10 21:52:43 UTC | 93 | 1 | 9% | 0.6 | 0.6 | 0 |
 | 2026-12-10 02:13:40 UTC | 92 | 3 | 23% | 9.6 | 18.6 | 0 |
-| 2026-12-09 09:12:08 UTC | 97 | 4 | 31% | 7.2 | 16.5 | 0 |
 
 ## ⚙️ How the pipeline works
 
@@ -196,4 +172,4 @@ Field units: `Score` points · `Ping` ms · `Speed` bit/s (self-reported) · `Up
 Code: MIT. Data: originates from VPN Gate's public API — respect their terms.
 
 ---
-*Auto-generated by [run #72](https://github.com/bhaylorina/vpngate-monitor/actions/runs/50289805542) at 2026-12-18 11:55:52 UTC. Next scheduled run: daily at 03:23 UTC.*
+*Auto-generated by [run #73](https://github.com/bhaylorina/vpngate-monitor/actions/runs/50347477175) at 2026-12-18 17:18:51 UTC. Next scheduled run: daily at 03:23 UTC.*
