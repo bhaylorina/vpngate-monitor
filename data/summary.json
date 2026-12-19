@@ -1,63 +1,63 @@
 {
  "meta": {
-  "fetched_at": "2026-12-19T16:26:36Z",
+  "fetched_at": "2026-12-19T20:49:38Z",
   "source": "https://www.vpngate.net/api/iphone/",
   "http_status": 200,
-  "raw_bytes": 1320584,
-  "sha256": "739bfb8f636c5150dbfeb022512596a166b671c1dc5eba9237f0d0be3f8a6010",
-  "duration_s": 1.71,
+  "raw_bytes": 1320499,
+  "sha256": "09e081f14dde468ea27e3df4b20c78bf62b0d83d93150ed7f45ba7d83c0b7990",
+  "duration_s": 2.56,
   "rows_parsed": 98,
   "rows_malformed": 0,
-  "rows_cleaned": 98,
-  "rows_dropped_invalid": 0,
+  "rows_cleaned": 96,
+  "rows_dropped_invalid": 2,
   "removed_exact_duplicates": 0,
   "removed_same_ip_duplicates": 0,
-  "unique_servers": 98,
-  "with_endpoint": 98,
+  "unique_servers": 96,
+  "with_endpoint": 96,
   "registry_size": 3000,
   "test_plan_size": 3000,
-  "test_plan_current": 98,
+  "test_plan_current": 96,
   "recall_days": 30
  },
- "fetched": 98,
- "tested": 13,
+ "fetched": 96,
+ "tested": 11,
  "alive": 2,
- "dead": 11,
- "untested": 2987,
- "alive_pct": 15.384615384615385,
+ "dead": 9,
+ "untested": 2989,
+ "alive_pct": 18.181818181818183,
  "usability": 0.0,
- "avg_mbps": 8.535,
- "median_mbps": 16.63,
- "max_mbps": 16.63,
+ "avg_mbps": 8.035,
+ "median_mbps": 15.61,
+ "max_mbps": 15.61,
  "mismatches": 0,
- "historical_known": 2902,
+ "historical_known": 2904,
  "revived": 2,
- "avg_connect_ms": 2879.0,
+ "avg_connect_ms": 3505.0,
  "fastest": [
   {
    "HostName": "vpn463659689-udp",
    "IP": "49.207.132.57",
    "CountryShort": "IN",
    "in_current_list": false,
-   "download_mbps": 16.63
+   "download_mbps": 15.61
   },
   {
    "HostName": "vpn359610091",
    "IP": "103.172.220.133",
    "CountryShort": "IN",
    "in_current_list": false,
-   "download_mbps": 0.44
+   "download_mbps": 0.46
   }
  ],
  "failure_breakdown": {
-  "tls_handshake_failed": 7,
+  "tls_handshake_failed": 5,
   "connect_timeout": 4
  },
- "runner_ip": "4.150.181.240",
+ "runner_ip": "172.210.142.209",
  "run": {
-  "number": "77",
-  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/50510937209",
+  "number": "78",
+  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/50538015658",
   "event": "schedule",
-  "generated_at": "2026-12-19T16:28:14Z"
+  "generated_at": "2026-12-19T20:51:17Z"
  }
 }
