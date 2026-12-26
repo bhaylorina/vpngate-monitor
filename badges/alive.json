@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
  "label": "verified alive",
- "message": "6/15 tested (40%)",
- "color": "green"
+ "message": "6/17 tested (35%)",
+ "color": "yellow"
 }
