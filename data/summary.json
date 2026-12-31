@@ -1,17 +1,17 @@
 {
  "meta": {
-  "fetched_at": "2026-12-30T23:13:13Z",
+  "fetched_at": "2026-12-31T04:47:17Z",
   "source": "https://www.vpngate.net/api/iphone/",
   "http_status": 200,
-  "raw_bytes": 1347222,
-  "sha256": "8579d782275e77d4a75fde72ccc5a0e61dfeea78236d6d796d0b657e6ac94fb1",
-  "duration_s": 1.99,
-  "rows_parsed": 100,
+  "raw_bytes": 1320485,
+  "sha256": "fe409a16f55944419bcdc67509f141262bf83b909dcae87368bb42ab068f1664",
+  "duration_s": 2.76,
+  "rows_parsed": 98,
   "rows_malformed": 0,
-  "rows_cleaned": 96,
-  "rows_dropped_invalid": 4,
+  "rows_cleaned": 97,
+  "rows_dropped_invalid": 1,
   "removed_exact_duplicates": 0,
-  "removed_same_ip_duplicates": 0,
+  "removed_same_ip_duplicates": 1,
   "unique_servers": 96,
   "with_endpoint": 96,
   "registry_size": 3000,
@@ -20,10 +20,10 @@
   "recall_days": 30
  },
  "fetched": 96,
- "tested": 14,
+ "tested": 16,
  "alive": 0,
- "dead": 14,
- "untested": 2986,
+ "dead": 16,
+ "untested": 2984,
  "alive_pct": 0.0,
  "usability": 0.0,
  "avg_mbps": null,
@@ -35,14 +35,15 @@
  "avg_connect_ms": null,
  "fastest": [],
  "failure_breakdown": {
-  "tls_handshake_failed": 11,
-  "connect_timeout": 3
+  "tls_handshake_failed": 12,
+  "connection_refused": 2,
+  "connect_timeout": 2
  },
- "runner_ip": "48.211.211.11",
+ "runner_ip": "20.161.55.100",
  "run": {
-  "number": "110",
-  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/52859797834",
+  "number": "111",
+  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/52903732708",
   "event": "schedule",
-  "generated_at": "2026-12-30T23:14:31Z"
+  "generated_at": "2026-12-31T04:48:34Z"
  }
 }
