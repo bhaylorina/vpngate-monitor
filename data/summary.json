@@ -1,63 +1,49 @@
 {
  "meta": {
-  "fetched_at": "2027-01-01T23:11:38Z",
+  "fetched_at": "2027-01-02T04:36:49Z",
   "source": "https://www.vpngate.net/api/iphone/",
   "http_status": 200,
-  "raw_bytes": 1306811,
-  "sha256": "cb1a98236e75273f213372733b75d702e01613a2a9ee16d54f4c4578ebfcde57",
-  "duration_s": 11.69,
-  "rows_parsed": 97,
+  "raw_bytes": 1293588,
+  "sha256": "d733be781d9539c11fec00cf34ebe57adde6f1b29f1afd1eb8db5d2a13da0586",
+  "duration_s": 2.94,
+  "rows_parsed": 96,
   "rows_malformed": 0,
-  "rows_cleaned": 95,
+  "rows_cleaned": 94,
   "rows_dropped_invalid": 2,
   "removed_exact_duplicates": 0,
-  "removed_same_ip_duplicates": 0,
-  "unique_servers": 95,
-  "with_endpoint": 95,
+  "removed_same_ip_duplicates": 1,
+  "unique_servers": 93,
+  "with_endpoint": 93,
   "registry_size": 3000,
   "test_plan_size": 3000,
-  "test_plan_current": 95,
+  "test_plan_current": 93,
   "recall_days": 30
  },
- "fetched": 95,
+ "fetched": 93,
  "tested": 15,
- "alive": 2,
- "dead": 13,
+ "alive": 0,
+ "dead": 15,
  "untested": 2985,
- "alive_pct": 13.333333333333334,
+ "alive_pct": 0.0,
  "usability": 0.0,
- "avg_mbps": 13.575,
- "median_mbps": 15.18,
- "max_mbps": 15.18,
+ "avg_mbps": null,
+ "median_mbps": null,
+ "max_mbps": null,
  "mismatches": 0,
- "historical_known": 2905,
- "revived": 2,
- "avg_connect_ms": 2627.0,
- "fastest": [
-  {
-   "HostName": "vpn929411652-udp",
-   "IP": "115.97.244.95",
-   "CountryShort": "IN",
-   "in_current_list": false,
-   "download_mbps": 15.18
-  },
-  {
-   "HostName": "vpn929411652",
-   "IP": "115.97.244.95",
-   "CountryShort": "IN",
-   "in_current_list": false,
-   "download_mbps": 11.97
-  }
- ],
+ "historical_known": 2907,
+ "revived": 0,
+ "avg_connect_ms": null,
+ "fastest": [],
  "failure_breakdown": {
-  "tls_handshake_failed": 10,
-  "cipher_error": 3
+  "tls_handshake_failed": 11,
+  "connect_timeout": 2,
+  "connection_refused": 2
  },
- "runner_ip": "3.42.157.170",
+ "runner_ip": "172.203.95.24",
  "run": {
-  "number": "116",
-  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/53214283698",
+  "number": "117",
+  "url": "https://github.com/bhaylorina/vpngate-monitor/actions/runs/53249051906",
   "event": "schedule",
-  "generated_at": "2027-01-01T23:13:09Z"
+  "generated_at": "2027-01-02T04:39:24Z"
  }
 }
